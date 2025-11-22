@@ -1,0 +1,659 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 13.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[     26275,        649]
+NotebookOptionsPosition[     22544,        573]
+NotebookOutlinePosition[     22951,        589]
+CellTagsIndexPosition[     22908,        586]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[TextData[{
+ "Mathematica",
+ StyleBox[" Practice Session - 6",
+  FontSlant->"Plain"]
+}], "Title",
+ CellChangeTimes->{{3.8876315728387423`*^9, 3.8876315878866663`*^9}},
+ FontSlant->"Italic",ExpressionUUID->"37c8df24-6dd8-44c5-b080-7b98ac22e7fe"],
+
+Cell[CellGroupData[{
+
+Cell["Random Numbers", "Section",
+ CellChangeTimes->{{3.8876316045386906`*^9, 
+  3.8876316074152894`*^9}},ExpressionUUID->"64a08fe4-8d9a-43fc-bd68-\
+20fcb61f5929"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"RandomReal", "[", "]"}]], "Input",
+ CellChangeTimes->{{3.88763161977776*^9, 3.8876316235124235`*^9}},
+ CellLabel->
+  "In[101]:=",ExpressionUUID->"55ef3a55-02e9-4c72-a29b-0184d9fa211a"],
+
+Cell[BoxData["0.8429269089950842`"], "Output",
+ CellChangeTimes->{3.8876316249217777`*^9},
+ CellLabel->
+  "Out[101]=",ExpressionUUID->"d0d3285b-74a3-4313-bb70-74a4319bc823"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"RandomReal", "[", 
+  RowBox[{
+   RowBox[{"-", "2"}], ",", " ", "2"}], "]"}]], "Input",
+ CellChangeTimes->{{3.8876316267576942`*^9, 3.887631649851477*^9}},
+ CellLabel->
+  "In[103]:=",ExpressionUUID->"07404c1c-c142-46b7-b09f-c4add8445410"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"-", "0.6842163088246056`"}], ",", 
+   RowBox[{"-", "0.5727642560239401`"}]}], "}"}]], "Output",
+ CellChangeTimes->{{3.887631634437644*^9, 3.8876316518030043`*^9}},
+ CellLabel->
+  "Out[103]=",ExpressionUUID->"608d77ac-596d-4669-834e-4b22dc3cb645"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"RandomReal", "[", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"-", "2"}], ",", "2"}], "}"}], ",", " ", "5"}], "]"}]], "Input",
+ CellChangeTimes->{{3.8876316828670626`*^9, 3.887631690868799*^9}},
+ CellLabel->
+  "In[104]:=",ExpressionUUID->"d469046c-d6ee-46d9-81ef-157c3e5d0e0b"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"-", "1.3799119916512712`"}], ",", 
+   RowBox[{"-", "1.874464759164539`"}], ",", "0.2603099913659399`", ",", 
+   "0.41253591875632534`", ",", 
+   RowBox[{"-", "1.8350779925790626`"}]}], "}"}]], "Output",
+ CellChangeTimes->{3.887631707237551*^9},
+ CellLabel->
+  "Out[104]=",ExpressionUUID->"50f0beb6-5802-4bcf-83c7-19a1a789b8c7"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"RandomReal", "[", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"-", "2"}], ",", "2"}], "}"}], ",", " ", "1"}], "]"}]], "Input",
+ CellChangeTimes->{{3.8876317136809516`*^9, 3.8876317210146737`*^9}},
+ CellLabel->
+  "In[105]:=",ExpressionUUID->"e883f43c-f651-4804-9762-b5719bbc1d7d"],
+
+Cell[BoxData[
+ RowBox[{"{", "0.4452816642137156`", "}"}]], "Output",
+ CellChangeTimes->{3.887631721988866*^9},
+ CellLabel->
+  "Out[105]=",ExpressionUUID->"ea27ef95-ec90-45a6-b7ec-208195f63162"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"RandomReal", "[", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"-", "2"}], ",", "2"}], "}"}], ",", " ", "6", ",", " ", 
+   RowBox[{"WorkingPrecision", "->", "3"}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.8876317328634405`*^9, 3.887631749103595*^9}},
+ CellLabel->
+  "In[106]:=",ExpressionUUID->"df3b50af-e4e3-4bb0-9ab7-3b8694314a64"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"1.0625`3.", ",", 
+   RowBox[{"-", "0.203125`3."}], ",", "1.0859375`3.", ",", "1.0390625`3.", 
+   ",", 
+   RowBox[{"-", "1.55078125`3."}], ",", 
+   RowBox[{"-", "0.140625`3."}]}], "}"}]], "Output",
+ CellChangeTimes->{3.88763175010583*^9},
+ CellLabel->
+  "Out[106]=",ExpressionUUID->"d6b2687e-fbd1-40cd-8f07-a0938680590d"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"RandomReal", "[", 
+   RowBox[{
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"-", "2"}], ",", "2"}], "}"}], ",", " ", 
+    RowBox[{"{", 
+     RowBox[{"3", ",", " ", "4"}], "}"}]}], "]"}], " ", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"1", "st", " ", "Argument"}], " ", "-", " ", "Range"}], ",", " ", 
+    RowBox[{
+     RowBox[{"2", "nd", " ", "Argument"}], " ", "-", " ", 
+     RowBox[{"Dimension", " ", "of", " ", "the", " ", "array"}]}]}], 
+   "*)"}]}]], "Input",
+ CellChangeTimes->{{3.887631766404643*^9, 3.887631852541388*^9}},
+ CellLabel->
+  "In[108]:=",ExpressionUUID->"68d62b52-5a4a-4716-a5d2-7b83e24d2b57"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"-", "1.8383395044297703`"}], ",", 
+     RowBox[{"-", "0.08799086016747992`"}], ",", "0.14206099125290628`", ",", 
+     "1.7960307912161042`"}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"-", "0.8455667282435018`"}], ",", "0.1597534594562795`", ",", 
+     "0.7627035396040585`", ",", "1.2300151011032732`"}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+    "0.9643364377750396`", ",", "1.8210757069722314`", ",", 
+     "0.14952029766826325`", ",", "0.8338370744976693`"}], "}"}]}], 
+  "}"}]], "Output",
+ CellChangeTimes->{3.887631791599706*^9, 3.8876318544430523`*^9},
+ CellLabel->
+  "Out[108]=",ExpressionUUID->"0708bb87-ebcc-483a-b160-cbc6f32f6866"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"ArrayPlot", "[", 
+  RowBox[{"RandomReal", "[", 
+   RowBox[{
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"-", "2"}], ",", "2"}], "}"}], ",", " ", 
+    RowBox[{"{", 
+     RowBox[{"30", ",", "30"}], "}"}]}], "]"}], "]"}]], "Input",
+ CellChangeTimes->{{3.8876318664976063`*^9, 3.8876318923013444`*^9}},
+ CellLabel->
+  "In[109]:=",ExpressionUUID->"df3797ab-04fd-42fe-a355-bfb9738aa982"],
+
+Cell[BoxData[
+ GraphicsBox[RasterBox[CompressedData["
+1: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
+31CZ0uU6hji7C2ds08eR88Lhv7Jaks8L5b8xtr4HbbVdY0HnGNpTeiui4yQo
+vvP27OQ3CSSWJi+N1UjeKbBhxZiOwcV3j4ldM3mO5qoPknti2KvLfF9P+mxj
+uyorfckYNNJzZg+EtcNmTPno/WKi93eW3vwUygbl/18qkt7yjAdTSDUyYlmm
+E65+NXem7Sbio5d2ncrlSxH3t7bEXKMPvvtf5hzY0YZghfJpnzI7EGzxj5en
+biuo7Oxh1e+9yD9OXTzvMx+2l4aTjyR1ob50gey6u2Tf7mRmee8dBOeiqdFc
+MeGh7HNFTo5EX//eKzNCeKDY9dQBDxEfxR9fU48bCpFUmNqUMPsnWFa/+vKS
+q2C7vFfu2TjhZf+BowdLKsEW9IafH5gCo7q26cxEM8lJJvrbu5rAXVg6X3ij
+Hql19OQ1ciQvyjpmbd3NQ9md+cuPVfMRvuLVk337R1G29UD0VBnpLyNbdeb1
+CVg0T8nOmj+Bep42QzCDh+APmmG56SOgu9XLvUnIh1t88U226iicEnJL2Vw+
+XBY3t9d3isG4NJPxWIcPezVO6nP/HlCXerUveNmEF5m28XuViP4voLcOGP1A
+uOH8q8s8hiBJernxHzvC35uuHyjM/QSuiflTmzhybp8Y5fWXv+L/APj+c2g=
+
+   "], {{0, 0}, {30, 30}}, {0, 1.9983400414758874`}],
+  Frame->Automatic,
+  FrameLabel->{None, None},
+  FrameTicks->{{None, None}, {None, None}},
+  GridLinesStyle->Directive[
+    GrayLevel[0.5, 0.4]],
+  Method->{
+   "DefaultBoundaryStyle" -> Automatic, 
+    "DefaultGraphicsInteraction" -> {
+     "Version" -> 1.2, "TrackMousePosition" -> {True, False}, 
+      "Effects" -> {
+       "Highlight" -> {"ratio" -> 2}, "HighlightPoint" -> {"ratio" -> 2}, 
+        "Droplines" -> {
+         "freeformCursorMode" -> True, 
+          "placement" -> {"x" -> "All", "y" -> "None"}}}}, "DefaultPlotStyle" -> 
+    Automatic}]], "Output",
+ CellChangeTimes->{3.8876318954747276`*^9},
+ CellLabel->
+  "Out[109]=",ExpressionUUID->"2df301a3-2e45-40bf-878e-2f084a23fcad"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"ListLinePlot", "[", 
+  RowBox[{"RandomReal", "[", 
+   RowBox[{
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"-", "1"}], ",", "1"}], "}"}], ",", " ", "50", ",", " ", 
+    RowBox[{"WorkingPrecision", "->", "7"}]}], "]"}], "]"}]], "Input",
+ CellChangeTimes->{{3.8876319160676155`*^9, 3.887631953296664*^9}},
+ CellLabel->
+  "In[110]:=",ExpressionUUID->"8bcd23f4-2ca6-42de-96e8-5fbfd8ab3b5b"],
+
+Cell[BoxData[
+ GraphicsBox[{{}, {{}, {}, 
+    {RGBColor[0.368417, 0.506779, 0.709798], PointSize[
+      NCache[
+       Rational[1, 60], 0.016666666666666666`]], AbsoluteThickness[1.6], 
+     LineBox[CompressedData["
+1:eJw10tsrg3Ecx/EnXKjdKJIkhyUtlpjzmGfOhxtR7rghSS7IodWunqQm5XAj
+pVbuuJhTu3JhW0SMC5s2C8lZy2nKH2DP5/d5Vs/Wa+/f9/d7nrW8gbGeoQRJ
+kkzxS/0Ur5isvpdbvrz8whq/lOOFqCyYrNq3FnhgT1EtjaZfsKfBYyshOgM2
+OrT9smCn4YY9F763PbHrcZ4lEmTPRz/9dbEX4Pwl8zdtUG3d637l+kLMS6m3
+7EbMH04dsBejd61c0iXo+f0euhSOfS5y3oT1DmOQLoNHXNp8Oe7n0P1OV6Bf
+hx7pStzfll17/irsv7vtoathf6afroHXF844b8b+c1/P7LXo0Rnt96+DlXk7
+11tw/tHJFXu9uJ/9ALuM9aU6zVbY1zctrAiPTy6zN2B+4vVN7KfAkt69z/0b
+4R1DmPOwYiv6YG/C83dsvnAeVta8YfZm2FHA/5cCS3+DRzy/BZ69uua8cNLq
+Bnsr7Oy8YxfOTrxlb8P++pEfdlhynUd5fjvcm8P/oyI8nBxh74B1kUv5H6NH
+nEw=
+      "]]}}, {{}, {}}},
+  AspectRatio->NCache[GoldenRatio^(-1), 0.6180339887498948],
+  Axes->{True, True},
+  AxesLabel->{None, None},
+  AxesOrigin->{0., 0},
+  DisplayFunction->Identity,
+  Frame->{{False, False}, {False, False}},
+  FrameLabel->{{None, None}, {None, None}},
+  FrameTicks->{{Automatic, Automatic}, {Automatic, Automatic}},
+  GridLines->{None, None},
+  GridLinesStyle->Directive[
+    GrayLevel[0.5, 0.4]],
+  Method->{
+   "OptimizePlotMarkers" -> True, "OptimizePlotMarkers" -> True, 
+    "CoordinatesToolOptions" -> {"DisplayFunction" -> ({
+        Identity[
+         Part[#, 1]], 
+        Identity[
+         Part[#, 2]]}& ), "CopiedValueFunction" -> ({
+        Identity[
+         Part[#, 1]], 
+        Identity[
+         Part[#, 2]]}& )}},
+  PlotRange->{{0., 50}, {-0.981583833694458, 0.7985560894012451}},
+  PlotRangeClipping->True,
+  PlotRangePadding->{{
+     Scaled[0.02], 
+     Scaled[0.02]}, {
+     Scaled[0.05], 
+     Scaled[0.05]}},
+  Ticks->{Automatic, Automatic}]], "Output",
+ CellChangeTimes->{3.887631955814931*^9},
+ CellLabel->
+  "Out[110]=",ExpressionUUID->"b130c866-894d-44c6-93ab-4b665d95faac"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{"RN", " ", "=", " ", 
+  RowBox[{"RandomReal", "[", 
+   RowBox[{
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"-", "1"}], ",", "1"}], "}"}], ",", " ", "5", ",", " ", 
+    RowBox[{"WorkingPrecision", "->", "2"}]}], "]"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"Sum", "[", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"RN", "[", 
+      RowBox[{"[", "i", "]"}], "]"}], "/", "5"}], ",", " ", 
+    RowBox[{"{", 
+     RowBox[{"i", ",", " ", "1", ",", " ", "5"}], "}"}]}], "]"}], " ", 
+  RowBox[{"(*", 
+   RowBox[{
+   "Average", " ", "of", " ", "the", " ", "random", " ", "numbers", " ", "so",
+     " ", "generated"}], "*)"}]}]}], "Input",
+ CellChangeTimes->{{3.8876319670877686`*^9, 3.887632063305674*^9}},
+ CellLabel->
+  "In[113]:=",ExpressionUUID->"4ddda393-e261-4828-9335-57673bff5157"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"-", "0.453125`2."}], ",", "0.59375`2.", ",", "0.078125`2.", ",", 
+   "0.921875`2.", ",", "0.609375`2."}], "}"}]], "Output",
+ CellChangeTimes->{{3.8876320373603373`*^9, 3.8876320647945685`*^9}},
+ CellLabel->
+  "Out[113]=",ExpressionUUID->"6fc60c90-6ea7-4b5c-aa34-d061065ee2c9"],
+
+Cell[BoxData["0.35`1.8187691012919076"], "Output",
+ CellChangeTimes->{{3.8876320373603373`*^9, 3.8876320648035774`*^9}},
+ CellLabel->
+  "Out[114]=",ExpressionUUID->"6877cfcf-23ba-466a-9956-8bc53fc35e09"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"RandomInteger", "[", 
+  RowBox[{"10", ",", " ", "5"}], "]"}]], "Input",
+ CellChangeTimes->{{3.887632069756699*^9, 3.8876320944124527`*^9}, {
+   3.887632133640827*^9, 3.88763214474494*^9}, 3.887632175028097*^9},
+ CellLabel->
+  "In[136]:=",ExpressionUUID->"8db977cc-63fe-4123-9979-59fcff75f578"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"6", ",", "3", ",", "3", ",", "6", ",", "5"}], "}"}]], "Output",
+ CellChangeTimes->{3.8876322885200105`*^9},
+ CellLabel->
+  "Out[136]=",ExpressionUUID->"c1178dcf-db26-452a-bb17-72bee6c792cc"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"1", ",", "9", ",", "7", ",", "10", ",", "3"}], "}"}]], "Input",
+ CellChangeTimes->{3.8876322799534636`*^9},
+ CellLabel->
+  "In[135]:=",ExpressionUUID->"1313d996-f854-4b8a-ad9e-efd39a407667"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"1", ",", "9", ",", "7", ",", "10", ",", "3"}], "}"}]], "Output",
+ CellChangeTimes->{3.887632279986376*^9},
+ CellLabel->
+  "Out[135]=",ExpressionUUID->"afc2135d-3139-4b3e-b752-cc1aca95fa6d"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"SeedRandom", "[", "20", "]"}], ";", 
+  RowBox[{"RandomInteger", "[", 
+   RowBox[{"10", ",", "5"}], "]"}]}]], "Input",
+ CellChangeTimes->{{3.887632182067808*^9, 3.887632207034086*^9}},
+ CellLabel->
+  "In[137]:=",ExpressionUUID->"f879a50f-695b-4783-a4bb-e92a1bfc2c06"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"9", ",", "0", ",", "2", ",", "9", ",", "4"}], "}"}]], "Output",
+ CellChangeTimes->{3.8876322968970118`*^9},
+ CellLabel->
+  "Out[137]=",ExpressionUUID->"591a6567-7a4d-4b02-99f4-b67a4c17ad33"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"9", ",", "0", ",", "2", ",", "9", ",", "4"}], "}"}]], "Input",
+ CellChangeTimes->{3.8876322117356405`*^9},
+ CellLabel->
+  "In[126]:=",ExpressionUUID->"b3edf51a-6126-4d8f-84ed-f48fe7720992"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"9", ",", "0", ",", "2", ",", "9", ",", "4"}], "}"}]], "Output",
+ CellChangeTimes->{3.8876322118024406`*^9},
+ CellLabel->
+  "Out[126]=",ExpressionUUID->"ef7c6710-e4d7-45cc-a9b6-f6227dcdeff2"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"BlockRandom", "[", 
+  RowBox[{"RandomInteger", "[", 
+   RowBox[{"10", ",", " ", "5"}], "]"}], "]"}]], "Input",
+ CellChangeTimes->{{3.8876322326803617`*^9, 3.8876322465478973`*^9}},
+ CellLabel->
+  "In[139]:=",ExpressionUUID->"9c24e24b-cc10-4e26-ba3b-535043b304a8"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"4", ",", "9", ",", "5", ",", "10", ",", "1"}], "}"}]], "Output",
+ CellChangeTimes->{{3.887632248064765*^9, 3.8876322518494806`*^9}, {
+  3.887632300077586*^9, 3.887632305267522*^9}},
+ CellLabel->
+  "Out[139]=",ExpressionUUID->"c21d80ed-2426-40c5-b5ab-74a5e0c09a6b"]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+},
+WindowSize->{718.5, 748.5},
+WindowMargins->{{Automatic, -5.25}, {Automatic, 0}},
+FrontEndVersion->"13.0 for Microsoft Windows (64-bit) (December 2, 2021)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"81b66d4e-45f8-4641-8d5d-631d61a50fd4"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[580, 22, 248, 6, 98, "Title",ExpressionUUID->"37c8df24-6dd8-44c5-b080-7b98ac22e7fe"],
+Cell[CellGroupData[{
+Cell[853, 32, 163, 3, 67, "Section",ExpressionUUID->"64a08fe4-8d9a-43fc-bd68-20fcb61f5929"],
+Cell[CellGroupData[{
+Cell[1041, 39, 208, 4, 28, "Input",ExpressionUUID->"55ef3a55-02e9-4c72-a29b-0184d9fa211a"],
+Cell[1252, 45, 173, 3, 32, "Output",ExpressionUUID->"d0d3285b-74a3-4313-bb70-74a4319bc823"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[1462, 53, 261, 6, 28, "Input",ExpressionUUID->"07404c1c-c142-46b7-b09f-c4add8445410"],
+Cell[1726, 61, 298, 7, 32, "Output",ExpressionUUID->"608d77ac-596d-4669-834e-4b22dc3cb645"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[2061, 73, 312, 8, 28, "Input",ExpressionUUID->"d469046c-d6ee-46d9-81ef-157c3e5d0e0b"],
+Cell[2376, 83, 379, 9, 32, "Output",ExpressionUUID->"50f0beb6-5802-4bcf-83c7-19a1a789b8c7"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[2792, 97, 314, 8, 28, "Input",ExpressionUUID->"e883f43c-f651-4804-9762-b5719bbc1d7d"],
+Cell[3109, 107, 193, 4, 32, "Output",ExpressionUUID->"ea27ef95-ec90-45a6-b7ec-208195f63162"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[3339, 116, 367, 9, 28, "Input",ExpressionUUID->"df3b50af-e4e3-4bb0-9ab7-3b8694314a64"],
+Cell[3709, 127, 360, 9, 32, "Output",ExpressionUUID->"d6b2687e-fbd1-40cd-8f07-a0938680590d"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4106, 141, 664, 19, 48, "Input",ExpressionUUID->"68d62b52-5a4a-4716-a5d2-7b83e24d2b57"],
+Cell[4773, 162, 747, 19, 52, "Output",ExpressionUUID->"0708bb87-ebcc-483a-b160-cbc6f32f6866"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5557, 186, 407, 11, 28, "Input",ExpressionUUID->"df3797ab-04fd-42fe-a355-bfb9738aa982"],
+Cell[5967, 199, 10020, 172, 376, "Output",ExpressionUUID->"2df301a3-2e45-40bf-878e-2f084a23fcad"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[16024, 376, 412, 10, 28, "Input",ExpressionUUID->"8bcd23f4-2ca6-42de-96e8-5fbfd8ab3b5b"],
+Cell[16439, 388, 1895, 49, 230, "Output",ExpressionUUID->"b130c866-894d-44c6-93ab-4b665d95faac"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[18371, 442, 809, 22, 67, "Input",ExpressionUUID->"4ddda393-e261-4828-9335-57673bff5157"],
+Cell[19183, 466, 328, 7, 32, "Output",ExpressionUUID->"6fc60c90-6ea7-4b5c-aa34-d061065ee2c9"],
+Cell[19514, 475, 203, 3, 32, "Output",ExpressionUUID->"6877cfcf-23ba-466a-9956-8bc53fc35e09"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[19754, 483, 317, 6, 28, "Input",ExpressionUUID->"8db977cc-63fe-4123-9979-59fcff75f578"],
+Cell[20074, 491, 230, 5, 32, "Output",ExpressionUUID->"c1178dcf-db26-452a-bb17-72bee6c792cc"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[20341, 501, 230, 5, 28, InheritFromParent,ExpressionUUID->"1313d996-f854-4b8a-ad9e-efd39a407667"],
+Cell[20574, 508, 229, 5, 32, "Output",ExpressionUUID->"afc2135d-3139-4b3e-b752-cc1aca95fa6d"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[20840, 518, 301, 7, 28, "Input",ExpressionUUID->"f879a50f-695b-4783-a4bb-e92a1bfc2c06"],
+Cell[21144, 527, 230, 5, 32, "Output",ExpressionUUID->"591a6567-7a4d-4b02-99f4-b67a4c17ad33"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[21411, 537, 229, 5, 28, InheritFromParent,ExpressionUUID->"b3edf51a-6126-4d8f-84ed-f48fe7720992"],
+Cell[21643, 544, 230, 5, 32, "Output",ExpressionUUID->"ef7c6710-e4d7-45cc-a9b6-f6227dcdeff2"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[21910, 554, 287, 6, 28, "Input",ExpressionUUID->"9c24e24b-cc10-4e26-ba3b-535043b304a8"],
+Cell[22200, 562, 304, 6, 55, "Output",ExpressionUUID->"c21d80ed-2426-40c5-b5ab-74a5e0c09a6b"]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+
